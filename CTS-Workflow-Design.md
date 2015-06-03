@@ -76,10 +76,13 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 6. Load
     1. eXist packaging ?
 
-7. Browsing
+7. P4-to-P5 Lookup Table
+    1. ...
+
+8. Browsing
     1. Ahab
 
-8. Annotating
+9. Annotating
     1. Perseids Client Apps, Perseids
 
 ### Goal for end of Aug 2015
@@ -92,6 +95,9 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 3. Automated test/load/update into CTS5 Repo serving Perseids and Ahab
 
 4. All texts on the [frequently-taught list](https://docs.google.com/spreadsheets/d/15ecuKuGHN4pRZ9BYsH9TSTK15ZxSCWZhUMvURnQKYZ0/edit#gid=0) completed
+
+5. Links from Catalog to Perseids 
+   1. Exact Scope/Requirements TBD 
 
 ### Things to verify/discuss
 
