@@ -50,9 +50,9 @@ State of Tools to support this process
 
 
 1. CTS-izing
+    1. [Misc. XSLT](https://github.com/PerseusDL/tei-conversion-tools)
+    1. eXist packaging?
     1. Capitains Toolkit
-    2. [Misc. XSLT](https://github.com/PerseusDL/tei-conversion-tools)
-    2. eXist packaging
 
 2. Unicode    
     1. Alpheios XSLT
