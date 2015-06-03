@@ -83,7 +83,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
     1. Perseids-Client-Apps ?
 
 6. Load
-    1. eXist packaging ?
+    1. eXist packaging 
 
 7. P4-to-P5 Lookup Table
     1. ...
