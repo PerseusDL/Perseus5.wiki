@@ -96,7 +96,10 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 
 4. All texts on the [frequently-taught list](https://docs.google.com/spreadsheets/d/15ecuKuGHN4pRZ9BYsH9TSTK15ZxSCWZhUMvURnQKYZ0/edit#gid=0) completed
 
-5. Links from Catalog to Perseids 
+5. Ahab Deployed 
+   1. Where?
+
+5. Links from Catalog to Ahab & Perseids 
    1. Exact Scope/Requirements TBD 
 
 ### Things to verify/discuss
