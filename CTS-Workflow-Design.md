@@ -45,7 +45,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 6. Full Epidoc conversion except URN missing
 7. in private but really should be open
 
-State of Tools to support this process
+Current state of Tools to support this process
 
 (see also [sequence diagrams](http://www.gliffy.com/go/publish/image/7880333/L.png))
 
@@ -72,6 +72,17 @@ State of Tools to support this process
 
 6. Load
     1. eXist packaging ?
+
+Goal for end of Aug 2015
+
+1. Completion of any texts mid-conversion 
+    1. Any text currently in any of annotsrc, perseids and pilots inventories checked and fully CTS-ized and EpiDoc
+
+2. Documented, repeatable and as automated as possible process to get from P4 to P5 per above steps
+
+3. Automated test/load/update into CTS5 Repo serving Perseids and Ahab
+
+4. All texts on the [frequently-taught list](https://docs.google.com/spreadsheets/d/15ecuKuGHN4pRZ9BYsH9TSTK15ZxSCWZhUMvURnQKYZ0/edit#gid=0) completed
 
 Things to verify/discuss
 
