@@ -16,6 +16,8 @@ A full transition of a text from P4 to P5 includes these steps:
     1. Test CTS Scheme
 
 2. Convert BetaCode to Unicode (if still in BetaCode)
+    1. English often has betacode in notes, etc.
+    2. Stella had been using Frederik's Scala version of Duke Betacode-to-Unicode converter (but has hyphen, apostrophe problem)
 
 3. Convert to EpiDoc
     1. If in private repo, verify copyright status
@@ -44,7 +46,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 2. CTS-ized but not tested
 3. CTS-ized but missing xml:lang
 3. CTS-ized with hacks
-4. Unicode with errors (apostrophe problem)
+4. Unicode with errors (hyphen, apostrophe problem)
 5. Pseudo epidoc conversion (epidoc with hacks and no new URN/filename)
 6. Full Epidoc conversion except URN missing
 7. in private but really should be open
@@ -60,7 +62,8 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 
 2. Unicode    
     1. Alpheios XSLT
-    2. ...
+    1. Frederik's Scala version of Duke Betacode-to-Unicode converter
+    3. ...
 
 3. Epidoc
     1. Catalog Request Form
