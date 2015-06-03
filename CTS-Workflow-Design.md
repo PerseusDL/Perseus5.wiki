@@ -1,8 +1,4 @@
-## Notes 2015-06-03
-
-### Current State of Affairs
-
-#### P4 to P5 conversion - Primary Source Texts
+## P4 to P5 conversion - Primary Source Texts
 
 A full transition of a text from P4 to P5 includes these steps:
 
@@ -71,12 +67,12 @@ State of Tools to support this process
 
 5. Test
     1. Capitains Toolkit?
-    1. ...
+    1. Perseids-Client-Apps ?
 
 6. Load
     1. eXist packaging ?
 
-Other things to verify/discuss
+Things to verify/discuss
 
 1. Whether we can move CVS private canonical repo to GitHub private repos now 
 1. CTS5/Ahab requirements for enforcing copyright protection
