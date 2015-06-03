@@ -50,6 +50,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 5. Pseudo epidoc conversion (epidoc with hacks and no new URN/filename)
 6. Full Epidoc conversion except URN missing
 7. in private but really should be open
+8. Not assigned CTS URNs at all
 
 ### Current state of Supporting Tools 
 
