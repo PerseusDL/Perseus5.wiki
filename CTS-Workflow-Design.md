@@ -10,6 +10,7 @@ A full transition of a text from P4 to P5 includes these steps:
     1. Decide on canonical citation scheme
     1. Encode the citation scheme in hierarchical markup if it isn't already
         1. We need to establish guidelines for doing this for the unusual cases and the translations
+        1. We need to includes tests to see if existing hierarchical markup needs fixing
     1. Enter the citation scheme in the teiHeader in `<refsDecl id="CTS"/>` (See [design](https://github.com/Capitains/Toolkit/blob/master/doc/CTS-Metadata-Design.md))
     1. Make sure xml:lang attribute is in `<text/>` and in 3-char code
     1. Test CTS Scheme
