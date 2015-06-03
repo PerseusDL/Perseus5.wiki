@@ -4,8 +4,6 @@
 
 #### P4 to P5 conversion - Primary Source Texts
 
-But this spreadsheet doesn't tell the full story, as the P5 texts are in a variety of states.
-
 A full transition of a text from P4 to P5 includes these steps:
 
 1. CTS-ize
