@@ -115,8 +115,9 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 ### Things to verify/discuss
 
 1. Whether we can move CVS private canonical repo to GitHub private repos now 
-1. CTS5/Ahab requirements for enforcing copyright protection
+1. CTS5/InventoryMaker requirements for enforcing copyright protection
 1. What else is missing?
+1. what to do with spreadsheet
 
 
 ## Links
