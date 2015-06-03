@@ -36,7 +36,7 @@ A full transition of a text from P4 to P5 includes these steps:
 
 6. Load in CTS 5 Server+
     1. Makes available to Perseids
-    1. Makes available to browse/search in Ahab
+    1. Makes available to browse/search in Nemo
 
 7. Update P4/P5 lookup table (we need a better solution than the [spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
 
@@ -109,7 +109,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 5. Ahab Deployed 
    1. Where?
 
-5. Links from Catalog to Ahab & Perseids 
+5. Links from Catalog to Nemo & Perseids 
    1. Exact Scope/Requirements TBD 
 
 ### Things to verify/discuss
