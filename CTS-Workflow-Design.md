@@ -6,6 +6,7 @@ A full transition of a text from P4 to P5 includes these steps:
 
 1. CTS-ize
     1. Split if in composite file
+        1. We need to figure out what to do with introductions, conclusions commentaries
     1. Decide on canonical citation scheme
     1. Encode the citation scheme in hierarchical markup if it isn't already
         1. We need to establish guidelines for doing this for the unusual cases and the translations
