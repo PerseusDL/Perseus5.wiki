@@ -19,6 +19,7 @@ A full transition of a text from P4 to P5 includes these steps:
     1. Copy to new filename
     1. Convert TEI
         1. Adhere to [Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
+        1. Dereference entities
     1. add URN to //div[@type='edition|translation']
 
 4. Add/Update .cts metadata
