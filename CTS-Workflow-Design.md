@@ -1,5 +1,63 @@
+## Links
 [User Stories](https://docs.google.com/spreadsheets/d/1tDxP3Rt5AQmI022mP_DmC7bIoC1lYTLQP1yjyjXd5To/edit?usp=sharing)
 
 [Inventory Maker Design](https://docs.google.com/drawings/d/1OG3JWVvjT8bFVAhEKaMJ1yhtYg6a_xvCZeIh64vmu04/edit?usp=sharing)
 
 [User Stories Sequences](http://www.gliffy.com/go/publish/image/7880333/L.png)
+
+[P4 to P5 Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
+
+[P4 TEI to P5 Epidoc Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
+
+## Notes 2015-06-03
+
+### Current State of Affairs
+
+#### P4 to P5 conversion - Primary Source Texts
+
+
+But this spreadsheet doesn't tell the full story, as the P5 texts are in a variety of states.
+
+A full transition of a text from P4 to P5 includes these steps:
+
+1. CTS-ize
+    1. Split if in composite file
+    1. Decide on canonical citation scheme
+    1. Encode the citation scheme in hierarchical markup if it isn't already
+        1. We need to establish guidelines for doing this for the unusual cases and the translations
+    1. Enter the citation scheme in the teiHeader in `<refsDecl id="CTS"/>` (See [design](https://github.com/Capitains/Toolkit/blob/master/doc/CTS-Metadata-Design.md))
+    1. Make sure xml:lang attribute is in `<text/>` and in 3-char code
+    1. Test CTS Scheme
+
+2. Convert BetaCode to Unicode (if still in BetaCode)
+
+3. Convert to EpiDoc
+    1. Request new URN
+    1. Copy to new filename
+    1. Convert TEI
+        1. Adhere to [Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
+    1. add URN to //div[@type='edition|translation']
+
+4. Add/Update .cts metadata
+    1. Eventually to be automated e.g. see [sequence](http://www.gliffy.com/go/publish/image/7880333/L.png)
+
+5. Test
+
+6. Load in CTS 5 Server
+
+7. Update P4/P5 lookup table (we need a better solution than the [spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
+
+
+
+Currently, the texts in GitHub are in any of the following states
+
+1. CTS-ized but need citation scheme checked to be sure it meets guidelines
+2. CTS-ized but not tested
+3. CTS-ized but missing xml:lang
+3. CTS-ized with hacks
+4. Unicode with errors (apostrophe problem)
+5. Pseudo epidoc conversion (epidoc with hacks and no new URN/filename)
+6. Full Epidoc conversion except URN missing
+
+
+TODO Copyright Text Discussion
