@@ -83,12 +83,15 @@ Other things to verify/discuss
 
 
 ## Links
-[User Stories](https://docs.google.com/spreadsheets/d/1tDxP3Rt5AQmI022mP_DmC7bIoC1lYTLQP1yjyjXd5To/edit?usp=sharing)
 
-[Inventory Maker Design](https://docs.google.com/drawings/d/1OG3JWVvjT8bFVAhEKaMJ1yhtYg6a_xvCZeIh64vmu04/edit?usp=sharing)
+[User Stories](https://docs.google.com/spreadsheets/d/1tDxP3Rt5AQmI022mP_DmC7bIoC1lYTLQP1yjyjXd5To/edit?usp=sharing)
 
 [User Stories Sequences](http://www.gliffy.com/go/publish/image/7880333/L.png)
 
-[P4 to P5 Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
+[Inventory Maker Design](https://docs.google.com/drawings/d/1OG3JWVvjT8bFVAhEKaMJ1yhtYg6a_xvCZeIh64vmu04/edit?usp=sharing)
 
 [P4 TEI to P5 Epidoc Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
+
+[P4 to P5 Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
+
+[Perseids Manual Process](https://github.com/PerseusDL/canonical/wiki/How-to-add-a-text-to-the-PerseusDL-canonical-repository-for-use-in-Perseids)
