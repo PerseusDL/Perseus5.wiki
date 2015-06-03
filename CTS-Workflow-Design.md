@@ -67,6 +67,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 
 3. Epidoc
     1. Catalog Request Form
+    1. Stella's Scala Tools
     1. ...
 
 4. CTS metadata
