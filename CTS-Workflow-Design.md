@@ -61,11 +61,13 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
     2. ...
 
 3. Epidoc
+    1. Catalog Request Form
     1. ...
 
 4. CTS metadata
+    1. Catalog Request Form
     1. inventory maker
-    1. Catalog process
+    1. ...
 
 5. Test
     1. Capitains Toolkit?
