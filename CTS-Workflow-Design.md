@@ -1,20 +1,8 @@
-## Links
-[User Stories](https://docs.google.com/spreadsheets/d/1tDxP3Rt5AQmI022mP_DmC7bIoC1lYTLQP1yjyjXd5To/edit?usp=sharing)
-
-[Inventory Maker Design](https://docs.google.com/drawings/d/1OG3JWVvjT8bFVAhEKaMJ1yhtYg6a_xvCZeIh64vmu04/edit?usp=sharing)
-
-[User Stories Sequences](http://www.gliffy.com/go/publish/image/7880333/L.png)
-
-[P4 to P5 Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
-
-[P4 TEI to P5 Epidoc Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
-
 ## Notes 2015-06-03
 
 ### Current State of Affairs
 
 #### P4 to P5 conversion - Primary Source Texts
-
 
 But this spreadsheet doesn't tell the full story, as the P5 texts are in a variety of states.
 
@@ -32,6 +20,7 @@ A full transition of a text from P4 to P5 includes these steps:
 2. Convert BetaCode to Unicode (if still in BetaCode)
 
 3. Convert to EpiDoc
+    1. If in private repo, verify copyright status
     1. Request new URN
     1. Copy to new filename
     1. Convert TEI
@@ -43,13 +32,15 @@ A full transition of a text from P4 to P5 includes these steps:
 
 5. Test
 
-6. Load in CTS 5 Server
+6. Load in CTS 5 Server+
+    1. Makes available to Perseids
+    1. Makes available to browse/search in Ahab
 
 7. Update P4/P5 lookup table (we need a better solution than the [spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
 
 
 
-Currently, the texts in GitHub are in any of the following states
+Currently, the texts in GitHub (and the CVS private canonical repo) are in any of the following states
 
 1. CTS-ized but need citation scheme checked to be sure it meets guidelines
 2. CTS-ized but not tested
@@ -58,6 +49,46 @@ Currently, the texts in GitHub are in any of the following states
 4. Unicode with errors (apostrophe problem)
 5. Pseudo epidoc conversion (epidoc with hacks and no new URN/filename)
 6. Full Epidoc conversion except URN missing
+7. in private but really should be open
+
+State of Tools to support this process
+
+1. CTS-izing
+    1. Capitains Toolkit
+    2. [Misc. XSLT](https://github.com/PerseusDL/tei-conversion-tools)
+    2. eXist packaging
+
+2. Unicode    
+    1. Alpheios XSLT
+    2. ...
+
+3. Epidoc
+    1. ...
+
+4. CTS metadata
+    1. inventory maker
+    1. Catalog process
+
+5. Test
+    1. Capitains Toolkit?
+    1. ...
+
+6. Load
+    1. eXist packaging ?
+
+Other things to verify/discuss
+
+1. Whether we can move CVS private canonical repo to GitHub private repos now 
+1. CTS5/Ahab requirements for enforcing copyright protection
 
 
-TODO Copyright Text Discussion
+## Links
+[User Stories](https://docs.google.com/spreadsheets/d/1tDxP3Rt5AQmI022mP_DmC7bIoC1lYTLQP1yjyjXd5To/edit?usp=sharing)
+
+[Inventory Maker Design](https://docs.google.com/drawings/d/1OG3JWVvjT8bFVAhEKaMJ1yhtYg6a_xvCZeIh64vmu04/edit?usp=sharing)
+
+[User Stories Sequences](http://www.gliffy.com/go/publish/image/7880333/L.png)
+
+[P4 to P5 Tracking Spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
+
+[P4 TEI to P5 Epidoc Guidelines](https://docs.google.com/spreadsheets/d/1t2XnfYZj0H8Dq85sLM8TZq3LyUzvcc3tk8_i_2rrLDk/edit#gid=0)
