@@ -86,8 +86,9 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 7. P4-to-P5 Lookup Table
     1. ...
 
-8. Browsing
-    1. Ahab
+8. Browsing and Searching
+    1. Nemo 
+    2. Ahab
 
 9. Annotating
     1. Perseids Client Apps, Perseids
