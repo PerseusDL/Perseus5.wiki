@@ -63,7 +63,7 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 2. Unicode    
     1. Alpheios XSLT
     1. Frederik's Scala version of Duke Betacode-to-Unicode converter
-    3. ...
+    1. Thibault's Python Tools (line numbering, betacode, entities)
 
 3. Epidoc
     1. Catalog Request Form
