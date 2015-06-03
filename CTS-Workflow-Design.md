@@ -26,8 +26,7 @@ A full transition of a text from P4 to P5 includes these steps:
     1. add URN to //div[@type='edition|translation']
 
 4. Add/Update .cts metadata
-    1. Eventually to be automated e.g. see [sequence](http://www.gliffy.com/go/publish/image/7880333/L.png)
-
+   
 5. Test
 
 6. Load in CTS 5 Server+
@@ -50,6 +49,9 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 7. in private but really should be open
 
 State of Tools to support this process
+
+(see also [sequence diagrams](http://www.gliffy.com/go/publish/image/7880333/L.png))
+
 
 1. CTS-izing
     1. Capitains Toolkit
