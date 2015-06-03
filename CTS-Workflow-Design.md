@@ -1,5 +1,7 @@
 ## P4 to P5 conversion - Primary Source Texts
 
+### Steps
+
 A full transition of a text from P4 to P5 includes these steps:
 
 1. CTS-ize
@@ -32,7 +34,7 @@ A full transition of a text from P4 to P5 includes these steps:
 
 7. Update P4/P5 lookup table (we need a better solution than the [spreadsheet](https://docs.google.com/spreadsheets/d/1ioyT7_RItEN3y309ot3-ls10FoPI3x3aWJLRavyxYUk/edit#gid=0)
 
-
+### Current Status of Texts
 
 Currently, the texts in GitHub (and the CVS private canonical repo) are in any of the following states
 
@@ -45,10 +47,9 @@ Currently, the texts in GitHub (and the CVS private canonical repo) are in any o
 6. Full Epidoc conversion except URN missing
 7. in private but really should be open
 
-Current state of Tools to support this process
+### Current state of Supporting Tools 
 
 (see also [sequence diagrams](http://www.gliffy.com/go/publish/image/7880333/L.png))
-
 
 1. CTS-izing
     1. [Misc. XSLT](https://github.com/PerseusDL/tei-conversion-tools)
@@ -73,7 +74,13 @@ Current state of Tools to support this process
 6. Load
     1. eXist packaging ?
 
-Goal for end of Aug 2015
+7. Browsing
+    1. Ahab
+
+8. Annotating
+    1. Perseids Client Apps, Perseids
+
+### Goal for end of Aug 2015
 
 1. Completion of any texts mid-conversion 
     1. Any text currently in any of annotsrc, perseids and pilots inventories checked and fully CTS-ized and EpiDoc
@@ -84,10 +91,11 @@ Goal for end of Aug 2015
 
 4. All texts on the [frequently-taught list](https://docs.google.com/spreadsheets/d/15ecuKuGHN4pRZ9BYsH9TSTK15ZxSCWZhUMvURnQKYZ0/edit#gid=0) completed
 
-Things to verify/discuss
+### Things to verify/discuss
 
 1. Whether we can move CVS private canonical repo to GitHub private repos now 
 1. CTS5/Ahab requirements for enforcing copyright protection
+1. What else is missing?
 
 
 ## Links
